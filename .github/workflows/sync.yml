@@ -16,6 +16,7 @@ jobs:
       - name: Checkout target repo
         uses: actions/checkout@v4
         with:
+          fetch-depth: 0
           persist-credentials: false
 
       - name: Sync upstream changes
